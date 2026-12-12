@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Gorga;Davide;;;
+FN:Davide Gorga
+TITLE:Medico in formazione specialistica in Medicina Legale
+ORG:Università degli Studi della Campania "Luigi Vanvitelli"
+EMAIL;TYPE=INTERNET,WORK,PREF:davide.gorga@unicampania.it
+EMAIL;TYPE=INTERNET,HOME:gorga.davide@gmail.com
+TEL;TYPE=CELL,VOICE:+393312828313
+END:VCARD
